@@ -13,8 +13,8 @@ const SITE = {
   location: "Bangkok, Thailand",
   heroTech: ["React", "JavaScript", "Tailwind CSS", "Laravel", "Python"],
 
-  // Profile photo shown in the hero frame. A local copy can live in assets/images/.
-  photo: "https://i.postimg.cc/TPqHc7ST/kopaing.jpg",
+  // Profile photo shown in the hero frame.
+  photo: "assets/images/kopaing.jpg",
   photoAlt: "Portrait of Paing Min Khant",
   chips: [
     { label: "Focus", value: "Frontend Development" },
